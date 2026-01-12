@@ -1,16 +1,39 @@
-## Hi there 👋
+# Lottis – 로또·스피또·연금복권 정보 분석 사이트
 
-<!--
-**lottis-kr/lottis-kr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Lottis**는 로또, 스피또, 연금복권 데이터를 기반으로  
+당첨번호 조회, 번호 분석, 출고율 정보, 명당 판매점 분석을 제공하는 정보 사이트입니다.
 
-Here are some ideas to get you started:
+## 주요 제공 기능
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 로또 당첨번호 최신 회차 조회
+- 로또 번호 분석 및 번호 생성
+- 스피또 출고율 및 당첨현황 확인
+- 연금복권 720 당첨번호 및 당첨금 정보
+- 로또 명당 판매점 분석
+
+## 로또 번호 분석
+
+로또 번호 분석은 과거 회차 데이터를 기반으로  
+번호 출현 빈도, 패턴, 분포를 확인할 수 있도록 구성되어 있습니다.  
+이를 통해 사용자는 보다 체계적으로 번호를 선택할 수 있습니다.
+
+## 스피또 출고율 정보
+
+스피또 1000, 스피또 2000 등 즉석복권의  
+출고율과 잔량 정보를 확인할 수 있으며,  
+판매점 선택 시 참고 자료로 활용할 수 있습니다.
+
+## 연금복권 720 정보
+
+연금복권 720의 최신 당첨번호, 당첨금, 실수령액 정보를 제공하여  
+사용자가 한눈에 결과를 확인할 수 있도록 구성되어 있습니다.
+
+## 공식 사이트
+
+👉 https://lottis.kr/
+
+로또 당첨번호 조회, 로또 번호 분석,  
+스피또 출고율 및 연금복권 정보를 한 곳에서 확인해 보세요.
+
+---
+
